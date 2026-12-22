@@ -23,3 +23,7 @@ A Python command-line tool that turns lecture notes (.txt, .md, .pdf) into revis
 ## Built with
 
 Python, google-genai, python-dotenv, pypdf
+
+## Live app
+
+https://ai-study-notes-summarizer-ba4hdpyvvtjocq3j6htxsa.streamlit.app/
