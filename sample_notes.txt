@@ -1,0 +1,9 @@
+Quantum Mechanics Basics
+
+Wave-particle duality says that light and matter behave as both waves and particles. The de Broglie wavelength is lambda equals h divided by p, where h is Planck's constant and p is momentum.
+
+The Heisenberg uncertainty principle says we cannot know a particle's position and momentum exactly at the same time. The product of their uncertainties is at least h divided by 4 pi.
+
+The photoelectric effect shows that light comes in packets called photons. Each photon has energy E equals h times f, where f is the frequency. Electrons are emitted only if the frequency is above a threshold.
+
+A qubit is the quantum version of a bit. It can be in a superposition of 0 and 1 until it is measured.
