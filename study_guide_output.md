@@ -1,31 +1,38 @@
-Here is a clear, structured summary of the engineering lecture notes, categorized by core concepts, key definitions, and formulas:
+**1. According to wave-particle duality, how do light and matter behave?**  
+A) Strictly as waves  
+B) Strictly as particles  
+C) As both waves and particles  
+D) As neither waves nor particles  
 
-### **Core Concepts**
-*   **Wave-Particle Duality:** Both light and matter exhibit properties of both waves and particles.
-*   **Heisenberg Uncertainty Principle:** It is fundamentally impossible to simultaneously know both the exact position and exact momentum of a particle. 
-*   **Photoelectric Effect:** 
-    *   Light travels in discrete packets called **photons**.
-    *   Electrons are only emitted from a material if the incident light frequency exceeds a specific threshold.
-*   **Quantum Bits (Qubits):** The quantum computing equivalent of a classical bit. A qubit can exist in a simultaneous **superposition** of both $0$ and $1$ states until it is observed or measured.
+**2. What does the Heisenberg uncertainty principle state that we cannot know simultaneously and exactly?**  
+A) Energy and mass  
+B) Position and momentum  
+C) Frequency and wavelength  
+D) Velocity and time  
+
+**3. In the context of the photoelectric effect, what are the packets of light called?**  
+A) Electrons  
+B) Quanta  
+C) Photons  
+D) Qubits  
+
+**4. According to the notes, when is an electron emitted in the photoelectric effect?**  
+A) Only if the frequency is above a threshold  
+B) Whenever light of any frequency shines on it  
+C) Only when Planck’s constant is zero  
+D) Only after the qubit is measured  
+
+**5. What is a qubit?**  
+A) The classical version of a wave  
+B) The momentum of a photon  
+C) A packet of energy with a specific frequency  
+D) The quantum version of a bit that can be in a superposition of 0 and 1  
 
 ---
 
-### **Key Definitions**
-*   **Photon:** A discrete packet (quantum) of light energy.
-*   **Superposition:** A quantum mechanical principle where a system exists in multiple states at the same time until measured.
-*   **Planck’s Constant ($h$):** A fundamental physical constant that relates a photon's energy to its frequency and determines the scale of quantum effects.
-
----
-
-### **Formulas**
-*   **de Broglie Wavelength:** 
-    $$\lambda = \frac{h}{p}$$
-    *(Where $\lambda$ = wavelength, $h$ = Planck's constant, $p$ = momentum)*
-
-*   **Heisenberg Uncertainty Principle:** 
-    $$\Delta x \cdot \Delta p \ge \frac{h}{4\pi}$$
-    *(Where $\Delta x$ = uncertainty in position, $\Delta p$ = uncertainty in momentum, $h$ = Planck's constant)*
-
-*   **Photon Energy:** 
-    $$E = h \cdot f$$
-    *(Where $E$ = energy of the photon, $h$ = Planck's constant, $f$ = frequency)*
+### **Answer Key**
+1. **C** (As both waves and particles)
+2. **B** (Position and momentum)
+3. **C** (Photons)
+4. **A** (Only if the frequency is above a threshold)
+5. **D** (The quantum version of a bit that can be in a superposition of 0 and 1)
